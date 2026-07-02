@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SomTech Solutions | Inquiry Form</title>
+</head>
+<style>
+body{
+    font-family:Arial;
+    background:#f2f7f2;
+}
+
+header,footer{
+    background:green;
+    color:white;
+    padding:10px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:10px;
+}
+
+table,th,td{
+    border:1px solid #000;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+</style>
+
+<body style="background-color:lightblue;">
+    <header>
+        <nav>
+            <h3>SomTech Solutions</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-container">
+
+            <form action="submit.php" method="POST">
+
+                <fieldset>
+                    <legend>Codsashada Adeeg IT Ah</legend>
+
+                    <label for="fullname">Magacaaga / Shirkadda:</label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="Tusaale: Jaamac Cali" minlength="4" required>
+
+                    <br><br>
+
+                    <label for="email">Email-ka:</label><br>
+                    <input type="email" id="email" name="email" placeholder="client@example.com" required>
+
+                    <br><br>
+
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password" minlength="8" required>
+
+                    <br><br>
+
+                    <label for="phone">Telefoon:</label><br>
+                    <input type="tel" id="phone" name="phone">
+
+                    <br><br>
+
+                    <label for="service">Dooro Adeegga:</label><br>
+                    <select id="service" name="service" required>
+                        <option value="">--Dooro Adeeg--</option>
+                        <option value="web">Web Development</option>
+                        <option value="app">Mobile App Development</option>
+                        <option value="cyber">Cybersecurity Solutions</option>
+                    </select>
+
+                    <br><br>
+
+                    <label>Nooca Macmiilka:</label><br>
+
+                    <input type="radio" id="startup" name="client_type" value="startup" checked>
+                    <label for="startup">Startup</label>
+
+                    <input type="radio" id="enterprise" name="client_type" value="enterprise">
+                    <label for="enterprise">Enterprise</label>
+
+                    <br><br>
+
+                    <label>Adeegyo Dheeraad ah:</label><br>
+
+                    <input type="checkbox" id="hosting" name="addons[]" value="hosting">
+                    <label for="hosting">Cloud Hosting</label>
+
+                    <input type="checkbox" id="seo" name="addons[]" value="seo">
+                    <label for="seo">SEO Support</label>
+
+                    <br><br>
+
+                    <label for="message">Faahfaahin:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+
+                    <br><br>
+
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+
+                </fieldset>
+
+            </form>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SomTech Solutions. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
